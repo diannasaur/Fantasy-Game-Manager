@@ -1,0 +1,5 @@
+Sword of Truth,Legendary,5.2,95
+Dragon Scale Shield,Legendary,15.7,88
+Amulet of Wisdom,Rare,1.1,65
+Boots of Speed,Uncommon,3,42
+Healing Potion,Common,0.5,25

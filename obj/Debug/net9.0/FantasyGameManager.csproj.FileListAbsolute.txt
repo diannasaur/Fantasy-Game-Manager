@@ -1,0 +1,15 @@
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.AssemblyInfoInputs.cache
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.AssemblyInfo.cs
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.csproj.CoreCompileInputs.cache
+C:\Users\diana\CS260\FantasyGameManager\bin\Debug\net9.0\FantasyGameManager.exe
+C:\Users\diana\CS260\FantasyGameManager\bin\Debug\net9.0\FantasyGameManager.deps.json
+C:\Users\diana\CS260\FantasyGameManager\bin\Debug\net9.0\FantasyGameManager.runtimeconfig.json
+C:\Users\diana\CS260\FantasyGameManager\bin\Debug\net9.0\FantasyGameManager.dll
+C:\Users\diana\CS260\FantasyGameManager\bin\Debug\net9.0\FantasyGameManager.pdb
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.dll
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\refint\FantasyGameManager.dll
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.pdb
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.genruntimeconfig.cache
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\ref\FantasyGameManager.dll
+C:\Users\diana\CS260\FantasyGameManager\obj\Debug\net9.0\FantasyGameManager.sourcelink.json
